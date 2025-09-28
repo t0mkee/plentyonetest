@@ -1,0 +1,11 @@
+{
+    "name"              :   "TestPlugin",
+    "namespace"         :   "TestPlugin",
+    "type"              :   "template",
+    "version"           :   "0.0.1",
+    "pluginIcon"        :   "icon_plugin_xs.png",
+    "description"       :   "",
+    "author"            :   "filip",
+    "authorIcon"        :   "icon_author_xs.png",
+    "serviceProvider"   :   "TestPlugin\\Providers\\TestPluginServiceProvider"
+}
